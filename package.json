@@ -1,0 +1,12 @@
+{
+  "name": "fantasy-notifier",
+  "version": "1.0.0",
+  "description": "Push notifications when a player on your fantasy football team does something in a live NFL game",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  }
+}

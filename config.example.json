@@ -1,0 +1,39 @@
+{
+  "platform": "sleeper",
+
+  "sleeper": {
+    "username": "your-sleeper-username",
+    "leagueIds": [],
+    "startersOnly": false
+  },
+
+  "espn": {
+    "leagueId": "12345678",
+    "teamId": 1,
+    "espn_s2": "",
+    "swid": "",
+    "startersOnly": false
+  },
+
+  "manual": {
+    "players": ["Patrick Mahomes", "Josh Allen (BUF)", "Bijan Robinson", "Ja'Marr Chase", "KC D/ST"]
+  },
+
+  "notify": {
+    "ntfy": { "topic": "pick-a-long-random-topic-name-here" }
+  },
+
+  "alerts": {
+    "touchdowns": true,
+    "turnovers": true,
+    "fieldGoals": true,
+    "bigPlays": true,
+    "bigPlayYards": 20,
+    "defense": true,
+    "everyTouch": false
+  },
+
+  "pollSeconds": 20,
+  "maxPlayAgeMinutes": 15,
+  "rosterRefreshMinutes": 30
+}

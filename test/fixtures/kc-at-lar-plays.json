@@ -1,0 +1,1360 @@
+[
+ {
+  "id": "401873096150",
+  "sequenceNumber": "15000",
+  "type": {
+   "id": "24",
+   "text": "Pass Reception",
+   "abbreviation": "REC"
+  },
+  "text": "(Shotgun) P.Mahomes pass short middle to X.Worthy to KC 42 for 5 yards (T.McDuffie).",
+  "awayScore": 0,
+  "homeScore": 0,
+  "period": {
+   "number": 1
+  },
+  "clock": {
+   "value": 834.0,
+   "displayValue": "13:54"
+  },
+  "scoringPlay": false,
+  "scoreValue": 0,
+  "team": {
+   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/12?lang=en&region=us"
+  },
+  "participants": [
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/3139477?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/401873096150/participants/3139477/statistics/0?lang=en&region=us"
+    },
+    "order": 1,
+    "type": "passer"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4683062?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/401873096150/participants/4683062/statistics/0?lang=en&region=us"
+    },
+    "order": 2,
+    "type": "receiver"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4426405?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/401873096150/participants/4426405/statistics/0?lang=en&region=us"
+    },
+    "order": 3,
+    "type": "tackler"
+   }
+  ],
+  "teamParticipants": [
+   {
+    "id": "12",
+    "order": 1,
+    "type": "offense"
+   },
+   {
+    "id": "14",
+    "order": 2,
+    "type": "defense"
+   }
+  ],
+  "statYardage": 5,
+  "isTurnover": false,
+  "wallclock": "2026-12-04T01:19:30Z"
+ },
+ {
+  "id": "401873096420",
+  "sequenceNumber": "42000",
+  "type": {
+   "id": "7",
+   "text": "Sack"
+  },
+  "text": "(Shotgun) M.Stafford sacked at KC 39 for -5 yards (C.Jones).",
+  "awayScore": 0,
+  "homeScore": 0,
+  "period": {
+   "number": 1
+  },
+  "clock": {
+   "value": 496.0,
+   "displayValue": "8:16"
+  },
+  "scoringPlay": false,
+  "scoreValue": 0,
+  "team": {
+   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/14?lang=en&region=us"
+  },
+  "participants": [
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/12483?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/401873096420/participants/12483/statistics/0?lang=en&region=us"
+    },
+    "order": 1,
+    "type": "passer"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/3044859?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/401873096420/participants/3044859/statistics/0?lang=en&region=us"
+    },
+    "order": 2,
+    "type": "sackedBy"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/3044859?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/401873096420/participants/3044859/statistics/0?lang=en&region=us"
+    },
+    "order": 3,
+    "type": "tackler"
+   }
+  ],
+  "teamParticipants": [
+   {
+    "id": "14",
+    "order": 1,
+    "type": "offense"
+   },
+   {
+    "id": "12",
+    "order": 2,
+    "type": "defense"
+   }
+  ],
+  "statYardage": -5,
+  "isTurnover": false,
+  "wallclock": "2026-12-04T01:30:16Z"
+ },
+ {
+  "id": "401873096514",
+  "sequenceNumber": "51400",
+  "type": {
+   "id": "3",
+   "text": "Pass Incompletion"
+  },
+  "text": "P.Mahomes pass incomplete deep middle to X.Worthy.",
+  "awayScore": 0,
+  "homeScore": 0,
+  "period": {
+   "number": 1
+  },
+  "clock": {
+   "value": 369.0,
+   "displayValue": "6:09"
+  },
+  "scoringPlay": false,
+  "scoreValue": 0,
+  "team": {
+   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/12?lang=en&region=us"
+  },
+  "participants": [
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/3139477?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/401873096514/participants/3139477/statistics/0?lang=en&region=us"
+    },
+    "order": 1,
+    "type": "passer"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4683062?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/401873096514/participants/4683062/statistics/0?lang=en&region=us"
+    },
+    "order": 2,
+    "type": "receiver"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4683062?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/401873096514/participants/4683062/statistics/0?lang=en&region=us"
+    },
+    "order": 3,
+    "type": "receiver"
+   }
+  ],
+  "teamParticipants": [
+   {
+    "id": "12",
+    "order": 1,
+    "type": "offense"
+   },
+   {
+    "id": "14",
+    "order": 2,
+    "type": "defense"
+   }
+  ],
+  "statYardage": 0,
+  "isTurnover": false,
+  "wallclock": "2026-12-04T01:35:20Z"
+ },
+ {
+  "id": "401873096689",
+  "sequenceNumber": "68900",
+  "type": {
+   "id": "26",
+   "text": "Pass Interception Return",
+   "abbreviation": "INTR"
+  },
+  "text": "(Shotgun) P.Mahomes pass deep right intended for T.Kelce INTERCEPTED by K.Kinchens at LA 26. K.Kinchens pushed ob at LA 29 for 3 yards (E.Johnson).",
+  "awayScore": 0,
+  "homeScore": 0,
+  "period": {
+   "number": 1
+  },
+  "clock": {
+   "value": 201.0,
+   "displayValue": "3:21"
+  },
+  "scoringPlay": false,
+  "scoreValue": 0,
+  "team": {
+   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/14?lang=en&region=us"
+  },
+  "participants": [
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/3139477?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/401873096689/participants/3139477/statistics/0?lang=en&region=us"
+    },
+    "order": 1,
+    "type": "passer"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4596363?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/401873096689/participants/4596363/statistics/0?lang=en&region=us"
+    },
+    "order": 2,
+    "type": "passDefender"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4596363?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/401873096689/participants/4596363/statistics/0?lang=en&region=us"
+    },
+    "order": 3,
+    "type": "returner"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4832955?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/401873096689/participants/4832955/statistics/0?lang=en&region=us"
+    },
+    "order": 4,
+    "type": "tackler"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/15847?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/401873096689/participants/15847/statistics/0?lang=en&region=us"
+    },
+    "order": 5,
+    "type": "other"
+   }
+  ],
+  "teamParticipants": [
+   {
+    "id": "14",
+    "order": 1,
+    "type": "defense"
+   },
+   {
+    "id": "12",
+    "order": 2,
+    "type": "offense"
+   }
+  ],
+  "statYardage": 3,
+  "isTurnover": true,
+  "wallclock": "2026-12-04T01:40:11Z"
+ },
+ {
+  "id": "401873096902",
+  "sequenceNumber": "90200",
+  "type": {
+   "id": "60",
+   "text": "Field Goal Missed",
+   "abbreviation": "FGM"
+  },
+  "text": "B.McManus 43 yard field goal is No Good, Wide Left, Center-J.Cardona, Holder-E.Evans.",
+  "awayScore": 0,
+  "homeScore": 0,
+  "period": {
+   "number": 1
+  },
+  "clock": {
+   "value": 58.0,
+   "displayValue": "0:58"
+  },
+  "scoringPlay": false,
+  "scoreValue": 0,
+  "team": {
+   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/12?lang=en&region=us"
+  },
+  "participants": [
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/16339?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/401873096902/participants/16339/statistics/0?lang=en&region=us"
+    },
+    "order": 1,
+    "type": "kicker"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/2575907?lang=en&region=us"
+    },
+    "order": 2,
+    "type": "snapper"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/5125875?lang=en&region=us"
+    },
+    "order": 3,
+    "type": "holder"
+   }
+  ],
+  "teamParticipants": [
+   {
+    "id": "12",
+    "order": 1,
+    "type": "defense"
+   },
+   {
+    "id": "14",
+    "order": 2,
+    "type": "offense"
+   }
+  ],
+  "statYardage": 43,
+  "isTurnover": false,
+  "wallclock": "2026-12-04T01:47:59Z"
+ },
+ {
+  "id": "4018730961124",
+  "sequenceNumber": "112400",
+  "type": {
+   "id": "59",
+   "text": "Field Goal Good",
+   "abbreviation": "FG"
+  },
+  "text": "J.Tucker 49 yard field goal is GOOD, Center-J.Winchester, Holder-M.Araiza.",
+  "awayScore": 3,
+  "homeScore": 0,
+  "period": {
+   "number": 2
+  },
+  "clock": {
+   "value": 756.0,
+   "displayValue": "12:36"
+  },
+  "scoringPlay": true,
+  "scoreValue": 3,
+  "team": {
+   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/12?lang=en&region=us"
+  },
+  "participants": [
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/15683?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730961124/participants/15683/statistics/0?lang=en&region=us"
+    },
+    "order": 1,
+    "type": "kicker"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/15683?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730961124/participants/15683/statistics/0?lang=en&region=us"
+    },
+    "order": 2,
+    "type": "scorer"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/16665?lang=en&region=us"
+    },
+    "order": 3,
+    "type": "snapper"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4361496?lang=en&region=us"
+    },
+    "order": 4,
+    "type": "holder"
+   }
+  ],
+  "teamParticipants": [
+   {
+    "id": "12",
+    "order": 1,
+    "type": "offense"
+   },
+   {
+    "id": "14",
+    "order": 2,
+    "type": "defense"
+   }
+  ],
+  "statYardage": 49,
+  "isTurnover": false,
+  "wallclock": "2026-12-04T01:58:32Z"
+ },
+ {
+  "id": "4018730961346",
+  "sequenceNumber": "134600",
+  "type": {
+   "id": "67",
+   "text": "Passing Touchdown",
+   "abbreviation": "TD"
+  },
+  "text": "M.Stafford pass short right to M.Klare for 16 yards, TOUCHDOWN. B.McManus extra point is GOOD, Center-J.Cardona, Holder-E.Evans.",
+  "awayScore": 3,
+  "homeScore": 7,
+  "period": {
+   "number": 2
+  },
+  "clock": {
+   "value": 516.0,
+   "displayValue": "8:36"
+  },
+  "scoringPlay": true,
+  "scoreValue": 6,
+  "team": {
+   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/14?lang=en&region=us"
+  },
+  "participants": [
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/12483?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730961346/participants/12483/statistics/0?lang=en&region=us"
+    },
+    "order": 1,
+    "type": "passer"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4833029?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730961346/participants/4833029/statistics/0?lang=en&region=us"
+    },
+    "order": 2,
+    "type": "receiver"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4833029?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730961346/participants/4833029/statistics/0?lang=en&region=us"
+    },
+    "order": 3,
+    "type": "scorer"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/16339?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730961346/participants/16339/statistics/0?lang=en&region=us"
+    },
+    "order": 4,
+    "type": "kicker"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/16339?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730961346/participants/16339/statistics/0?lang=en&region=us"
+    },
+    "order": 5,
+    "type": "patScorer"
+   }
+  ],
+  "teamParticipants": [
+   {
+    "id": "14",
+    "order": 1,
+    "type": "offense"
+   },
+   {
+    "id": "12",
+    "order": 2,
+    "type": "defense"
+   }
+  ],
+  "statYardage": 16,
+  "isTurnover": false,
+  "wallclock": "2026-12-04T02:08:53Z"
+ },
+ {
+  "id": "4018730961552",
+  "sequenceNumber": "155200",
+  "type": {
+   "id": "24",
+   "text": "Pass Reception",
+   "abbreviation": "REC"
+  },
+  "text": "(Shotgun) P.Mahomes pass short middle to J.Downs to LA 24 for 27 yards (J.Wallace; K.Kinchens).",
+  "awayScore": 3,
+  "homeScore": 7,
+  "period": {
+   "number": 2
+  },
+  "clock": {
+   "value": 322.0,
+   "displayValue": "5:22"
+  },
+  "scoringPlay": false,
+  "scoreValue": 0,
+  "team": {
+   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/12?lang=en&region=us"
+  },
+  "participants": [
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/3139477?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730961552/participants/3139477/statistics/0?lang=en&region=us"
+    },
+    "order": 1,
+    "type": "passer"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4688813?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730961552/participants/4688813/statistics/0?lang=en&region=us"
+    },
+    "order": 2,
+    "type": "receiver"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4572371?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730961552/participants/4572371/statistics/0?lang=en&region=us"
+    },
+    "order": 3,
+    "type": "assistedBy"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4596363?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730961552/participants/4596363/statistics/0?lang=en&region=us"
+    },
+    "order": 4,
+    "type": "assistedBy"
+   }
+  ],
+  "teamParticipants": [
+   {
+    "id": "12",
+    "order": 1,
+    "type": "offense"
+   },
+   {
+    "id": "14",
+    "order": 2,
+    "type": "defense"
+   }
+  ],
+  "statYardage": 27,
+  "isTurnover": false,
+  "wallclock": "2026-12-04T02:16:50Z"
+ },
+ {
+  "id": "4018730961645",
+  "sequenceNumber": "164500",
+  "type": {
+   "id": "59",
+   "text": "Field Goal Good",
+   "abbreviation": "FG"
+  },
+  "text": "J.Tucker 34 yard field goal is GOOD, Center-J.Winchester, Holder-M.Araiza.",
+  "awayScore": 6,
+  "homeScore": 7,
+  "period": {
+   "number": 2
+  },
+  "clock": {
+   "value": 226.0,
+   "displayValue": "3:46"
+  },
+  "scoringPlay": true,
+  "scoreValue": 3,
+  "team": {
+   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/12?lang=en&region=us"
+  },
+  "participants": [
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/15683?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730961645/participants/15683/statistics/0?lang=en&region=us"
+    },
+    "order": 1,
+    "type": "kicker"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/15683?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730961645/participants/15683/statistics/0?lang=en&region=us"
+    },
+    "order": 2,
+    "type": "scorer"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/16665?lang=en&region=us"
+    },
+    "order": 3,
+    "type": "snapper"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4361496?lang=en&region=us"
+    },
+    "order": 4,
+    "type": "holder"
+   }
+  ],
+  "teamParticipants": [
+   {
+    "id": "12",
+    "order": 1,
+    "type": "offense"
+   },
+   {
+    "id": "14",
+    "order": 2,
+    "type": "defense"
+   }
+  ],
+  "statYardage": 34,
+  "isTurnover": false,
+  "wallclock": "2026-12-04T02:20:14Z"
+ },
+ {
+  "id": "4018730961914",
+  "sequenceNumber": "191400",
+  "type": {
+   "id": "24",
+   "text": "Pass Reception",
+   "abbreviation": "REC"
+  },
+  "text": "(Shotgun) P.Mahomes pass short right to X.Worthy ran ob at KC 40 for 12 yards (K.Kinchens).",
+  "awayScore": 6,
+  "homeScore": 7,
+  "period": {
+   "number": 2
+  },
+  "clock": {
+   "value": 87.0,
+   "displayValue": "1:27"
+  },
+  "scoringPlay": false,
+  "scoreValue": 0,
+  "team": {
+   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/12?lang=en&region=us"
+  },
+  "participants": [
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/3139477?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730961914/participants/3139477/statistics/0?lang=en&region=us"
+    },
+    "order": 1,
+    "type": "passer"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4683062?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730961914/participants/4683062/statistics/0?lang=en&region=us"
+    },
+    "order": 2,
+    "type": "receiver"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4596363?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730961914/participants/4596363/statistics/0?lang=en&region=us"
+    },
+    "order": 3,
+    "type": "tackler"
+   }
+  ],
+  "teamParticipants": [
+   {
+    "id": "12",
+    "order": 1,
+    "type": "offense"
+   },
+   {
+    "id": "14",
+    "order": 2,
+    "type": "defense"
+   }
+  ],
+  "statYardage": 12,
+  "isTurnover": false,
+  "wallclock": "2026-12-04T02:32:41Z"
+ },
+ {
+  "id": "4018730962261",
+  "sequenceNumber": "226100",
+  "type": {
+   "id": "59",
+   "text": "Field Goal Good",
+   "abbreviation": "FG"
+  },
+  "text": "J.Tucker 32 yard field goal is GOOD, Center-J.Winchester, Holder-M.Araiza.",
+  "awayScore": 9,
+  "homeScore": 7,
+  "period": {
+   "number": 2
+  },
+  "clock": {
+   "value": 4.0,
+   "displayValue": "0:04"
+  },
+  "scoringPlay": true,
+  "scoreValue": 3,
+  "team": {
+   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/12?lang=en&region=us"
+  },
+  "participants": [
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/15683?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730962261/participants/15683/statistics/0?lang=en&region=us"
+    },
+    "order": 1,
+    "type": "kicker"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/15683?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730962261/participants/15683/statistics/0?lang=en&region=us"
+    },
+    "order": 2,
+    "type": "scorer"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/16665?lang=en&region=us"
+    },
+    "order": 3,
+    "type": "snapper"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4361496?lang=en&region=us"
+    },
+    "order": 4,
+    "type": "holder"
+   }
+  ],
+  "teamParticipants": [
+   {
+    "id": "12",
+    "order": 1,
+    "type": "offense"
+   },
+   {
+    "id": "14",
+    "order": 2,
+    "type": "defense"
+   }
+  ],
+  "statYardage": 32,
+  "isTurnover": false,
+  "wallclock": "2026-12-04T02:42:05Z"
+ },
+ {
+  "id": "4018730962577",
+  "sequenceNumber": "257700",
+  "type": {
+   "id": "59",
+   "text": "Field Goal Good",
+   "abbreviation": "FG"
+  },
+  "text": "B.McManus 22 yard field goal is GOOD, Center-J.Cardona, Holder-E.Evans.",
+  "awayScore": 9,
+  "homeScore": 10,
+  "period": {
+   "number": 3
+  },
+  "clock": {
+   "value": 603.0,
+   "displayValue": "10:03"
+  },
+  "scoringPlay": true,
+  "scoreValue": 3,
+  "team": {
+   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/14?lang=en&region=us"
+  },
+  "participants": [
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/16339?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730962577/participants/16339/statistics/0?lang=en&region=us"
+    },
+    "order": 1,
+    "type": "kicker"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/16339?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730962577/participants/16339/statistics/0?lang=en&region=us"
+    },
+    "order": 2,
+    "type": "scorer"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/2575907?lang=en&region=us"
+    },
+    "order": 3,
+    "type": "snapper"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/5125875?lang=en&region=us"
+    },
+    "order": 4,
+    "type": "holder"
+   }
+  ],
+  "teamParticipants": [
+   {
+    "id": "14",
+    "order": 1,
+    "type": "offense"
+   },
+   {
+    "id": "12",
+    "order": 2,
+    "type": "defense"
+   }
+  ],
+  "statYardage": 22,
+  "isTurnover": false,
+  "wallclock": "2026-12-04T03:05:31Z"
+ },
+ {
+  "id": "4018730962778",
+  "sequenceNumber": "277800",
+  "type": {
+   "id": "26",
+   "text": "Pass Interception Return",
+   "abbreviation": "INTR"
+  },
+  "text": "P.Mahomes pass deep right intended for R.Rice INTERCEPTED by Q.Lake at LA 22. Q.Lake to LA 22 for no gain (T.Kelce).",
+  "awayScore": 9,
+  "homeScore": 10,
+  "period": {
+   "number": 3
+  },
+  "clock": {
+   "value": 385.0,
+   "displayValue": "6:25"
+  },
+  "scoringPlay": false,
+  "scoreValue": 0,
+  "team": {
+   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/14?lang=en&region=us"
+  },
+  "participants": [
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/3139477?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730962778/participants/3139477/statistics/0?lang=en&region=us"
+    },
+    "order": 1,
+    "type": "passer"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4249128?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730962778/participants/4249128/statistics/0?lang=en&region=us"
+    },
+    "order": 2,
+    "type": "passDefender"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4249128?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730962778/participants/4249128/statistics/0?lang=en&region=us"
+    },
+    "order": 3,
+    "type": "returner"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/15847?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730962778/participants/15847/statistics/0?lang=en&region=us"
+    },
+    "order": 4,
+    "type": "tackler"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4428331?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730962778/participants/4428331/statistics/0?lang=en&region=us"
+    },
+    "order": 5,
+    "type": "other"
+   }
+  ],
+  "teamParticipants": [
+   {
+    "id": "14",
+    "order": 1,
+    "type": "defense"
+   },
+   {
+    "id": "12",
+    "order": 2,
+    "type": "offense"
+   }
+  ],
+  "statYardage": 0,
+  "isTurnover": true,
+  "wallclock": "2026-12-04T03:12:58Z"
+ },
+ {
+  "id": "4018730962859",
+  "sequenceNumber": "285900",
+  "type": {
+   "id": "7",
+   "text": "Sack"
+  },
+  "text": "(Shotgun) M.Stafford sacked at LA 11 for -10 yards (G.Karlaftis).",
+  "awayScore": 9,
+  "homeScore": 10,
+  "period": {
+   "number": 3
+  },
+  "clock": {
+   "value": 292.0,
+   "displayValue": "4:52"
+  },
+  "scoringPlay": false,
+  "scoreValue": 0,
+  "team": {
+   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/14?lang=en&region=us"
+  },
+  "participants": [
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/12483?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730962859/participants/12483/statistics/0?lang=en&region=us"
+    },
+    "order": 1,
+    "type": "passer"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4426659?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730962859/participants/4426659/statistics/0?lang=en&region=us"
+    },
+    "order": 2,
+    "type": "sackedBy"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4426659?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730962859/participants/4426659/statistics/0?lang=en&region=us"
+    },
+    "order": 3,
+    "type": "tackler"
+   }
+  ],
+  "teamParticipants": [
+   {
+    "id": "14",
+    "order": 1,
+    "type": "offense"
+   },
+   {
+    "id": "12",
+    "order": 2,
+    "type": "defense"
+   }
+  ],
+  "statYardage": -10,
+  "isTurnover": false,
+  "wallclock": "2026-12-04T03:17:27Z"
+ },
+ {
+  "id": "4018730963058",
+  "sequenceNumber": "305800",
+  "type": {
+   "id": "60",
+   "text": "Field Goal Missed",
+   "abbreviation": "FGM"
+  },
+  "text": "J.Tucker 49 yard field goal is No Good, Wide Right, Center-J.Winchester, Holder-M.Araiza.",
+  "awayScore": 9,
+  "homeScore": 10,
+  "period": {
+   "number": 3
+  },
+  "clock": {
+   "value": 90.0,
+   "displayValue": "1:30"
+  },
+  "scoringPlay": false,
+  "scoreValue": 0,
+  "team": {
+   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/14?lang=en&region=us"
+  },
+  "participants": [
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/15683?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730963058/participants/15683/statistics/0?lang=en&region=us"
+    },
+    "order": 1,
+    "type": "kicker"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/16665?lang=en&region=us"
+    },
+    "order": 2,
+    "type": "snapper"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4361496?lang=en&region=us"
+    },
+    "order": 3,
+    "type": "holder"
+   }
+  ],
+  "teamParticipants": [
+   {
+    "id": "14",
+    "order": 1,
+    "type": "defense"
+   },
+   {
+    "id": "12",
+    "order": 2,
+    "type": "offense"
+   }
+  ],
+  "statYardage": 49,
+  "isTurnover": false,
+  "wallclock": "2026-12-04T03:22:50Z"
+ },
+ {
+  "id": "4018730963209",
+  "sequenceNumber": "320900",
+  "type": {
+   "id": "24",
+   "text": "Pass Reception",
+   "abbreviation": "REC"
+  },
+  "text": "P.Mahomes pass deep right to X.Worthy pushed ob at LA 42 for 38 yards (Q.Lake).",
+  "awayScore": 9,
+  "homeScore": 10,
+  "period": {
+   "number": 3
+  },
+  "clock": {
+   "value": 19.0,
+   "displayValue": "0:19"
+  },
+  "scoringPlay": false,
+  "scoreValue": 0,
+  "team": {
+   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/12?lang=en&region=us"
+  },
+  "participants": [
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/3139477?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730963209/participants/3139477/statistics/0?lang=en&region=us"
+    },
+    "order": 1,
+    "type": "passer"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4683062?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730963209/participants/4683062/statistics/0?lang=en&region=us"
+    },
+    "order": 2,
+    "type": "receiver"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4249128?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730963209/participants/4249128/statistics/0?lang=en&region=us"
+    },
+    "order": 3,
+    "type": "tackler"
+   }
+  ],
+  "teamParticipants": [
+   {
+    "id": "12",
+    "order": 1,
+    "type": "offense"
+   },
+   {
+    "id": "14",
+    "order": 2,
+    "type": "defense"
+   }
+  ],
+  "statYardage": 38,
+  "isTurnover": false,
+  "wallclock": "2026-12-04T03:28:46Z"
+ },
+ {
+  "id": "4018730963451",
+  "sequenceNumber": "345100",
+  "type": {
+   "id": "68",
+   "text": "Rushing Touchdown",
+   "abbreviation": "TD"
+  },
+  "text": "K.Walker left end for 5 yards, TOUCHDOWN. TWO-POINT CONVERSION ATTEMPT. P.Mahomes pass to T.Kelce is complete. ATTEMPT SUCCEEDS.",
+  "awayScore": 17,
+  "homeScore": 10,
+  "period": {
+   "number": 4
+  },
+  "clock": {
+   "value": 655.0,
+   "displayValue": "10:55"
+  },
+  "scoringPlay": true,
+  "scoreValue": 6,
+  "team": {
+   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/12?lang=en&region=us"
+  },
+  "participants": [
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4567048?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730963451/participants/4567048/statistics/0?lang=en&region=us"
+    },
+    "order": 1,
+    "type": "rusher"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4567048?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730963451/participants/4567048/statistics/0?lang=en&region=us"
+    },
+    "order": 2,
+    "type": "scorer"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/15847?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730963451/participants/15847/statistics/0?lang=en&region=us"
+    },
+    "order": 3,
+    "type": "patScorer"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/3139477?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730963451/participants/3139477/statistics/0?lang=en&region=us"
+    },
+    "order": 4,
+    "type": "patPasser"
+   }
+  ],
+  "teamParticipants": [
+   {
+    "id": "12",
+    "order": 1,
+    "type": "offense"
+   },
+   {
+    "id": "14",
+    "order": 2,
+    "type": "defense"
+   }
+  ],
+  "statYardage": 5,
+  "isTurnover": false,
+  "wallclock": "2026-12-04T03:37:26Z"
+ },
+ {
+  "id": "4018730963740",
+  "sequenceNumber": "374000",
+  "type": {
+   "id": "7",
+   "text": "Sack"
+  },
+  "text": "(Shotgun) M.Stafford sacked at KC 38 for -9 yards (C.Jones).",
+  "awayScore": 17,
+  "homeScore": 10,
+  "period": {
+   "number": 4
+  },
+  "clock": {
+   "value": 272.0,
+   "displayValue": "4:32"
+  },
+  "scoringPlay": false,
+  "scoreValue": 0,
+  "team": {
+   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/12?lang=en&region=us"
+  },
+  "participants": [
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/12483?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730963740/participants/12483/statistics/0?lang=en&region=us"
+    },
+    "order": 1,
+    "type": "passer"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/3044859?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730963740/participants/3044859/statistics/0?lang=en&region=us"
+    },
+    "order": 2,
+    "type": "sackedBy"
+   },
+   {
+    "athlete": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/3044859?lang=en&region=us"
+    },
+    "playStatistics": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/plays/4018730963740/participants/3044859/statistics/0?lang=en&region=us"
+    },
+    "order": 3,
+    "type": "tackler"
+   }
+  ],
+  "teamParticipants": [
+   {
+    "id": "12",
+    "order": 1,
+    "type": "defense"
+   },
+   {
+    "id": "14",
+    "order": 2,
+    "type": "offense"
+   }
+  ],
+  "statYardage": -9,
+  "isTurnover": false,
+  "wallclock": "2026-12-04T03:49:40Z"
+ }
+]

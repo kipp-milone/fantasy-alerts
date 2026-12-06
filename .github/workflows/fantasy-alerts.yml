@@ -1,0 +1,56 @@
+# Runs the notifier on GitHub's servers, so alerts reach your phone with no
+# computer of yours switched on. Every 30 minutes it checks whether any of
+# your players' games is live or about to start. If one is, it keeps
+# watching until those games end; if not, it exits within a minute.
+name: Fantasy alerts
+
+on:
+  schedule:
+    - cron: '7,37 * * * *'   # GitHub can start these a few minutes late
+  workflow_dispatch:          # lets you start it by hand from the Actions tab
+
+# One watcher at a time; a newer run waits for the current one to finish.
+concurrency:
+  group: fantasy-alerts
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # Remembers which alerts were already sent, so a new run never repeats one.
+      - name: Restore sent-alert history
+        uses: actions/cache/restore@v4
+        with:
+          path: .state.json
+          key: state-${{ github.run_id }}
+          restore-keys: state-
+
+      - name: Check that the config secret is set
+        env:
+          FANTASY_CONFIG: ${{ secrets.FANTASY_CONFIG }}
+        run: |
+          if [ -z "$FANTASY_CONFIG" ]; then
+            echo "::error::Add your config.json contents as a repository secret named FANTASY_CONFIG (Settings > Secrets and variables > Actions)."
+            exit 1
+          fi
+
+      - name: Watch games
+        env:
+          FANTASY_CONFIG: ${{ secrets.FANTASY_CONFIG }}
+        # --quiet keeps player names and plays out of the logs, which are public in a public repo.
+        run: node src/index.js --until-idle --max-minutes 330 --quiet
+
+      - name: Save sent-alert history
+        if: always() && hashFiles('.state.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .state.json
+          key: state-${{ github.run_id }}-${{ github.run_attempt }}
