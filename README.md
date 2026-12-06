@@ -54,6 +54,17 @@ Add a team in parentheses when two players share a name. A team abbreviation on 
 
 On any platform, set `startersOnly: true` to skip your bench.
 
+**Your opponent.** With Sleeper and ESPN, the program finds whoever you play this week by itself, and reloads it every 30 minutes, so lineup changes and a new week's opponent are picked up. Only their starters are watched, because bench points don't count against you; set `opponentStartersOnly: false` to watch their bench too. With a manual list, add `"opponent": ["Name", ...]` and `"opponentName": "Their team"` under `manual`, and update them each week. Turn opponent alerts off with `"alerts": { "opponent": false }`.
+
+An opponent alert looks like this:
+```
+🔴 OPPONENT · TOUCHDOWN: Jayden Daniels
+Your opponent Need A Ring's player
+J.Daniels left end for 5 yards, TOUCHDOWN. ...
+WSH 14 - TEN 7 · Q2 4:12
+```
+They are sent at normal priority, so only your own players' touchdowns and turnovers come through as urgent.
+
 ## What triggers a notification
 
 Each alert type can be switched on or off under `alerts` in `config.json`:
@@ -65,6 +76,7 @@ Each alert type can be switched on or off under `alerts` in `config.json`:
 | `fieldGoals` | on | your kicker makes, misses or has a field goal blocked, or misses an extra point |
 | `bigPlays` | on | a run, catch, completion or return of `bigPlayYards` (20) or more |
 | `defense` | on | your D/ST gets a sack, interception, fumble recovery, safety, blocked kick or defensive/return TD |
+| `opponent` | on | the same alerts for the starters of the team you play this week. These alerts start with 🔴 **OPPONENT** and say whose player it is. |
 | `everyTouch` | **off** | every carry, catch, completion and sack. Expect about 100 notifications on a Sunday. |
 
 Each play produces at most one alert per player: the most important one. Touchdowns and turnovers are sent at high priority, so they can come through Do Not Disturb if you allow ntfy to.

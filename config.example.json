@@ -12,11 +12,14 @@
     "teamId": 1,
     "espn_s2": "",
     "swid": "",
-    "startersOnly": false
+    "startersOnly": false,
+    "opponentStartersOnly": true
   },
 
   "manual": {
-    "players": ["Patrick Mahomes", "Josh Allen (BUF)", "Bijan Robinson", "Ja'Marr Chase", "KC D/ST"]
+    "players": ["Patrick Mahomes", "Josh Allen (BUF)", "Bijan Robinson", "Ja'Marr Chase", "KC D/ST"],
+    "opponent": ["Lamar Jackson", "Saquon Barkley", "PHI D/ST"],
+    "opponentName": "Their team name"
   },
 
   "notify": {
@@ -30,6 +33,7 @@
     "bigPlays": true,
     "bigPlayYards": 20,
     "defense": true,
+    "opponent": true,
     "everyTouch": false
   },
 

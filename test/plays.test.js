@@ -12,7 +12,7 @@ const game = { away: 'KC', home: 'LAR', awayId: '12', homeId: '14' };
 function roster({ players = {}, defenses = {}, byName = [] }) {
   const r = emptyRoster();
   for (const [id, p] of Object.entries(players)) r.players.set(id, p);
-  for (const [id, n] of Object.entries(defenses)) r.defenses.set(id, n);
+  for (const [id, d] of Object.entries(defenses)) r.defenses.set(id, typeof d === 'string' ? { name: d } : d);
   r.byName.push(...byName);
   return r;
 }
@@ -79,6 +79,27 @@ test('alert keys are unique so nothing is sent twice', () => {
   });
   const keys = run(r, { ...DEFAULT_ALERTS, everyTouch: true }).map((a) => a.key);
   assert.equal(new Set(keys).size, keys.length);
+});
+
+test("opponent's players get clearly marked alerts", () => {
+  const r = roster({
+    players: {
+      3139477: { name: 'Patrick Mahomes', teamId: '12' },
+      12483: { name: 'Matthew Stafford', teamId: '14', opponent: 'Need A Ring' },
+    },
+    defenses: { 14: { name: 'Rams D/ST', opponent: 'Need A Ring' } },
+  });
+  const out = run(r);
+  const mine = out.filter((a) => !a.opponent);
+  const theirs = out.filter((a) => a.opponent);
+  assert.ok(mine.length && theirs.length);
+  for (const a of mine) assert.doesNotMatch(a.title + a.message, /OPPONENT|opponent/);
+  const td = theirs.find((a) => a.kind === 'touchdown');
+  assert.equal(td.title, 'OPPONENT · TD pass: Matthew Stafford');
+  assert.match(td.message, /^Your opponent Need A Ring's player\n/);
+  assert.equal(td.tags[0], 'red_circle');
+  assert.ok(td.priority <= 3, 'opponent alerts never use urgent priority');
+  assert.ok(theirs.some((a) => a.title === 'OPPONENT · Interception: Rams D/ST'));
 });
 
 test('helpers', () => {

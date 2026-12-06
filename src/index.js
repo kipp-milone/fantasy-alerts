@@ -4,7 +4,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
-import { loadRoster, describeRoster, rosterSize, rosterTeamIds } from './roster.js';
+import { loadRoster, describeRoster, rosterSize, rosterCounts, rosterTeamIds } from './roster.js';
 import { getGames, getGame, getPlays } from './espn.js';
 import { alertsForPlay, DEFAULT_ALERTS } from './plays.js';
 import { send } from './notify.js';
@@ -87,9 +87,10 @@ try {
   process.exit(1);
 }
 let rosterLoadedAt = Date.now();
+const counts = rosterCounts(roster);
 console.log(quiet
-  ? `Watching ${rosterSize(roster)} players.`
-  : `Watching ${rosterSize(roster)} players:\n${describeRoster(roster)}\n`);
+  ? `Watching ${counts.mine} of your players${counts.opponent ? ` and ${counts.opponent} of your opponent's` : ''}.`
+  : `${describeRoster(roster)}\n`);
 if (args.roster) process.exit(0);
 if (!rosterSize(roster)) {
   console.error('Your roster is empty, so there is nothing to watch.');

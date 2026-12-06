@@ -10,6 +10,7 @@ export const DEFAULT_ALERTS = {
   bigPlayYards: 20,
   defense: true,      // your D/ST: sacks, takeaways, safeties, return/defensive TDs, blocked kicks
   everyTouch: false,  // every carry, catch, completion and sack: lots of notifications
+  opponent: true,     // the same alerts for your opponent's starters this week, clearly marked
 };
 
 // Highest priority first; each alert kind maps to the config switch that enables it.
@@ -139,14 +140,18 @@ function scoreLine(play, game) {
 export function alertsForPlay(play, game, roster, alerts = DEFAULT_ALERTS) {
   if (isNullified(play)) return [];
   const out = [];
-  const add = (who, [kind, label], dedupeId) => {
+  const add = (entry, [kind, label], dedupeId) => {
+    const who = entry.name;
+    const opp = entry.opponent;
     out.push({
       key: `${play.id}:${dedupeId}`,
       kind,
-      title: `${label}: ${who}`,
-      message: `${play.text}\n${scoreLine(play, game)}`,
-      priority: PRIORITY[kind],
-      tags: TAGS[kind],
+      opponent: Boolean(opp),
+      // Opponent alerts start with a red circle and "OPPONENT" so they can't be mistaken for yours.
+      title: opp ? `OPPONENT · ${label}: ${who}` : `${label}: ${who}`,
+      message: `${opp ? `Your opponent ${opp}'s player\n` : ''}${play.text}\n${scoreLine(play, game)}`,
+      priority: opp ? Math.min(PRIORITY[kind], 3) : PRIORITY[kind],
+      tags: opp ? ['red_circle', ...TAGS[kind]] : TAGS[kind],
     });
   };
 
@@ -154,7 +159,7 @@ export function alertsForPlay(play, game, roster, alerts = DEFAULT_ALERTS) {
     const p = roster.players.get(athleteId);
     if (!p) continue;
     const hit = pick(playerKinds(play, roles, p.name, alerts), alerts);
-    if (hit) add(p.name, hit, athleteId);
+    if (hit) add(p, hit, athleteId);
   }
 
   const gameTeams = new Set([game.awayId, game.homeId]);
@@ -163,13 +168,13 @@ export function alertsForPlay(play, game, roster, alerts = DEFAULT_ALERTS) {
     const roles = rolesFromText(play.text ?? '', p.short);
     if (!roles.size) continue;
     const hit = pick(playerKinds(play, roles, p.name, alerts), alerts);
-    if (hit) add(p.name, hit, `name:${p.short}`);
+    if (hit) add(p, hit, `name:${p.short}`);
   }
 
-  for (const [teamId, name] of roster.defenses) {
+  for (const [teamId, d] of roster.defenses) {
     if (!gameTeams.has(teamId)) continue;
     const hit = pick(defenseKinds(play, teamId), alerts);
-    if (hit) add(name || `${abbrFromTeamId(teamId)} D/ST`, hit, `def:${teamId}`);
+    if (hit) add({ ...d, name: d.name || `${abbrFromTeamId(teamId)} D/ST` }, hit, `def:${teamId}`);
   }
   return out;
 }
