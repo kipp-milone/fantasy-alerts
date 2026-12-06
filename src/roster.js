@@ -116,12 +116,12 @@ async function espnFantasyRoster(cfg) {
   const season = cfg.season ?? (now.getMonth() < 2 ? now.getFullYear() - 1 : now.getFullYear());
   const url = `https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/${season}/segments/0/leagues/${cfg.leagueId}?view=mRoster&view=mTeam`;
   const headers = {};
-  if (cfg.espn_s2 && cfg.swid) headers.Cookie = `espn_s2=${cfg.espn_s2}; SWID=${cfg.swid}`;
+  if (cfg.espn_s2) headers.Cookie = `espn_s2=${cfg.espn_s2}` + (cfg.swid ? `; SWID=${cfg.swid}` : '');
   let data;
   try {
     data = await getJson(url, { headers });
   } catch (e) {
-    if (e.status === 401) throw new Error('ESPN says this league is private: add espn_s2 and swid cookies to config.json (see README).');
+    if (e.status === 401) throw new Error('ESPN says this league is private: add your espn_s2 cookie to the config (see README), or check that it has not expired.');
     throw e;
   }
   const team = data.teams?.find((t) => String(t.id) === String(cfg.teamId));

@@ -41,10 +41,10 @@ It needs Node.js 20 or later. There is nothing to `npm install`.
 
 **Sleeper.** Enter your username. All your leagues are watched by default. To watch only some of them, list their IDs in `leagueIds`. The ID is the number in the league's URL.
 
-**ESPN Fantasy.** `leagueId` is the `leagueId=` number in your league's URL. `teamId` is the `teamId=` number on your team's page. For a **private** league you also need two cookies:
+**ESPN Fantasy.** `leagueId` is the `leagueId=` number in your league's URL. `teamId` is the `teamId=` number on your team's page. For a **private** league you also need your `espn_s2` login cookie (`SWID` is optional):
 1. Log in at fantasy.espn.com on a computer.
 2. Open DevTools (F12), then go to Application → Cookies → `https://fantasy.espn.com`.
-3. Copy the values of `espn_s2` and `SWID` (include the curly braces) into the config.
+3. Copy the value of `espn_s2` into the config. If you also copy `SWID`, include its curly braces.
 
 **Manual (Yahoo, NFL.com, CBS, anything else).** List names in `manual.players`:
 ```json
