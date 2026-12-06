@@ -6,6 +6,7 @@ export async function getJson(url, { headers = {}, timeoutMs = 20000 } = {}) {
   if (!res.ok) {
     const err = new Error(`HTTP ${res.status} for ${url.split('?')[0]}`);
     err.status = res.status;
+    err.body = await res.text().catch(() => '');
     throw err;
   }
   return res.json();

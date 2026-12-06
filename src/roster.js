@@ -107,6 +107,27 @@ async function sleeperRoster(cfg, cacheDir) {
 
 // ---------------------------------------------------------------- ESPN Fantasy
 
+/** Undo common copy-paste damage: spaces, line breaks, quotes, a leading "espn_s2=". */
+function cleanCookie(value, name) {
+  if (!value) return '';
+  let v = String(value).replace(/\s+/g, '').replace(/^["'“”‘’]+|["'“”‘’]+$/g, '');
+  v = v.replace(new RegExp(`^${name}=`, 'i'), '');
+  // Browsers sometimes show the decoded form ("+" and "/" instead of "%2B" and "%2F").
+  if (name === 'espn_s2' && !v.includes('%') && /[+/=]/.test(v)) v = encodeURIComponent(v);
+  return v;
+}
+
+/** Says what may be wrong with the cookie without printing it (logs can be public). */
+function cookieDiagnosis(raw, cleaned) {
+  if (!raw) return 'The config has no espn_s2 value. Private leagues need it (see README).';
+  const notes = [`The espn_s2 value is ${cleaned.length} characters long (ESPN's are usually 250-350)`];
+  if (/\s/.test(raw)) notes.push('it contained spaces or line breaks, which were removed');
+  if (/["'“”‘’]/.test(raw)) notes.push('it contained quote marks');
+  if (!/^AE/.test(cleaned)) notes.push('it does not start with "AE" like ESPN cookies do');
+  if (/\.\.\.|…/.test(raw)) notes.push('it contains "..." so it may have been cut short');
+  return `${notes.join('; ')}. Copy espn_s2 again; if it was right, ESPN may have expired it (logging out of ESPN does that), so log in and copy the new value.`;
+}
+
 const ESPN_POS = { 1: 'QB', 2: 'RB', 3: 'WR', 4: 'TE', 5: 'K', 16: 'D/ST' };
 const ESPN_BENCH_SLOTS = new Set([20, 21]); // bench, IR
 
@@ -115,14 +136,19 @@ async function espnFantasyRoster(cfg) {
   const now = new Date();
   const season = cfg.season ?? (now.getMonth() < 2 ? now.getFullYear() - 1 : now.getFullYear());
   const url = `https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/${season}/segments/0/leagues/${cfg.leagueId}?view=mRoster&view=mTeam`;
-  const headers = {};
-  if (cfg.espn_s2) headers.Cookie = `espn_s2=${cfg.espn_s2}` + (cfg.swid ? `; SWID=${cfg.swid}` : '');
+  const s2 = cleanCookie(cfg.espn_s2, 'espn_s2');
+  const swid = cleanCookie(cfg.swid, 'SWID');
+  const fetchLeague = (withSwid) => getJson(url, {
+    headers: s2 ? { Cookie: `espn_s2=${s2}` + (withSwid && swid ? `; SWID=${swid.replace(/^\{?(.*?)\}?$/, '{$1}')}` : '') } : {},
+  });
   let data;
   try {
-    data = await getJson(url, { headers });
+    data = await fetchLeague(true);
   } catch (e) {
-    if (e.status === 401) throw new Error('ESPN says this league is private: add your espn_s2 cookie to the config (see README), or check that it has not expired.');
-    throw e;
+    if (e.status !== 401) throw e;
+    // A mistyped SWID can spoil a good espn_s2, so try once without it.
+    if (s2 && swid) data = await fetchLeague(false).catch(() => null);
+    if (!data) throw new Error(`ESPN refused to show league ${cfg.leagueId} (HTTP 401). ${cookieDiagnosis(cfg.espn_s2, s2)}`);
   }
   const team = data.teams?.find((t) => String(t.id) === String(cfg.teamId));
   if (!team) throw new Error(`ESPN team ${cfg.teamId} not found. Teams: ${data.teams?.map((t) => `${t.id}=${t.name ?? t.abbrev}`).join(', ')}`);
